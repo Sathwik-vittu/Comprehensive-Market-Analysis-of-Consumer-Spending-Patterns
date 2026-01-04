@@ -1,0 +1,1 @@
+# Comprehensive-Market-Analysis-of-Consumer-Spending-Patterns
